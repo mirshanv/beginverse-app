@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "VideoFlow",
+    "slug": "videoflow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "videoflow",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0B0B"
+    },
+    "web": {
+      "output": "single"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cezcon.videoflow"
+    },
+    "android": {
+      "package": "com.cezcon.videoflow",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B0B0B"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "VideoFlow needs access to your photos so you can upload your company logo."
+        }
+      ]
+    ]
+  }
+}
